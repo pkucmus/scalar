@@ -1,5 +1,15 @@
 # @scalar/nuxt
 
+## 0.5.50
+
+### Patch Changes
+
+#### Updated Dependencies
+
+- **@scalar/api-client@2.19.2**
+
+- **@scalar/api-reference@1.43.11**
+
 ## 0.5.49
 
 ### Patch Changes

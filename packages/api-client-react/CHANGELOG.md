@@ -1,5 +1,13 @@
 # @scalar/api-client-react
 
+## 1.3.74
+
+### Patch Changes
+
+#### Updated Dependencies
+
+- **@scalar/api-client@2.19.2**
+
 ## 1.3.73
 
 ### Patch Changes

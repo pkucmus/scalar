@@ -1,5 +1,14 @@
 # @scalar/scripts
 
+## 0.0.70
+
+### Patch Changes
+
+#### Updated Dependencies
+
+- **@scalar/components@0.16.26**
+  - [#7846](https://github.com/scalar/scalar/pull/7846): Fix dev dep issue
+
 ## 0.0.69
 
 ### Patch Changes

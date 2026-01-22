@@ -1,5 +1,18 @@
 # @scalar/api-client
 
+## 2.19.2
+
+### Patch Changes
+
+#### Updated Dependencies
+
+- **@scalar/components@0.16.26**
+  - [#7846](https://github.com/scalar/scalar/pull/7846): Fix dev dep issue
+
+- **@scalar/sidebar@0.7.16**
+
+- **@scalar/use-codemirror@0.13.20**
+
 ## 2.19.1
 
 ### Patch Changes

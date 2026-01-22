@@ -1,5 +1,14 @@
 # @scalar/openapi-to-markdown
 
+## 0.3.26
+
+### Patch Changes
+
+#### Updated Dependencies
+
+- **@scalar/components@0.16.26**
+  - [#7846](https://github.com/scalar/scalar/pull/7846): Fix dev dep issue
+
 ## 0.3.25
 
 ### Patch Changes

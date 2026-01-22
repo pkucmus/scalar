@@ -1,5 +1,16 @@
 # scalar-app
 
+## 0.1.267
+
+### Patch Changes
+
+#### Updated Dependencies
+
+- **@scalar/components@0.16.26**
+  - [#7846](https://github.com/scalar/scalar/pull/7846): Fix dev dep issue
+
+- **@scalar/api-client@2.19.2**
+
 ## 0.1.266
 
 ### Patch Changes
